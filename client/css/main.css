@@ -1,0 +1,89 @@
+@font-face {
+  font-family: "Capture it";
+  src: url("../css/font/Capture\ it.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+header {
+    font-size: 25px;                /* MODIFICA SOLO QUESTO: scala tutto l'header */
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;            
+    padding: 1em 2em;
+    position: sticky;               
+    top: 0;
+    z-index: 100;
+    background-color: #000000;
+}
+
+.logo {
+    width: 4em;                     
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 1.5em;                     
+    font-size: 0.8em;                 
+    margin: 0;
+    padding: 0;
+}
+
+nav ul li {
+    transition: 0.3s;
+    border-bottom: 2px solid transparent;
+}
+
+nav ul li a {
+    color: #fff;
+    text-decoration: none;
+}
+
+nav ul li:hover, .home {
+    border-color: #fff;
+}
+
+body{
+    background-color: #000000;
+    color: #fff;
+    font-family: sans-serif;
+    font-family: "Capture it", sans-serif;
+    letter-spacing: 0.1em;
+}
+
+.button{
+    background-color: #000000;
+    display: inline-block;
+    padding: 1em 1em;
+    color: #fff;
+    text-decoration: none;
+    border: 2px solid #fff;
+}
+
+.button:hover{
+    background-color: #fff;
+    color: #000000;
+}
+
+.hero_section {
+    display: flex;
+    align-items: inherit;      /* Centra verticalmente il testo rispetto alla foto */
+    justify-content: space-between;
+    gap: 2em;                 /* Crea spazio tra il testo e la foto */
+    padding: 5% 10%;
+}
+
+.hero_text {
+    width: 55%;               /* Leggermente ridotto per dare respiro */
+}
+
+.hero_img {
+    width: 45%;               /* Larghezza della colonna della foto */
+}
+
+.hero_img img {
+    width: 100%;              /* Costringe la foto a stare dentro il 45% */
+    height: auto;             /* Mantiene le proporzioni senza schiacciarla */
+    display: block;           /* Rimuove spazi vuoti indesiderati */
+    border-radius: 10px;      /* Opzionale: arrotonda leggermente gli angoli */
+}
