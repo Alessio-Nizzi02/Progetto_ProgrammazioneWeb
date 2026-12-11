@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Metropolis</title>
+    <link rel="stylesheet" href="css/main.css">
+    <script src="script/script1.js"></script>
+</head>
+<body>
+    <header class="header">
+        <a href="login.html" class="logo-link">
+        <img src="immagini/logo.png" class="logo" alt="logo">
+        </a>
+    <nav>
+        <ul class="menu">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="corsi.html">Corsi</a></li>
+            <li><a href="aboutus.html">About us</a></li>
+            <li class="login"><a href="login.html">Login</a></li>
+        </ul>
+    </nav>
+    </header>
+    <section class="scelta">
+        <div class="scelta-box">
+            <div class="sceltaLoginRegistra">
+                <button type="button" id="login" class="btn active"  onclick="cambiaScheda('login')">Accedi</button>
+                <button type="button" id="registrati" class="btn"  onclick="cambiaScheda('registrati')">Registrati</button>
+            </div>
+         
+
+        <form id="form-login" class="form">
+            <h2>BENTORNATO</h2>
+            <input type="email" placeholder="Email" required>
+            <input type="password" placeholder="Password" required>
+            <button type="submit" class="button submit">Entra</button>
+        </form>
+
+        <form id="form-registrati" class="form" style="display: none;">
+            <h2>UNISCITI A NOI</h2>
+            <input type="text" placeholder="Nome" required>
+            <input type="text" placeholder="Cognome" required>
+            <input type="email" placeholder="Email" required>
+            <input type="password" placeholder="Password" required>
+            <button type="submit" class="button submit">Crea Account</button>
+        </form>
+        <p id="messaggio-auth" class="msg-feedback"></p>
+    </div>
+
+
+
+
+
+    </section>
+
+
+
+
+   <footer>
+    <p>Ci trovate:</p>
+    <p>Via San Cristoforo, 41 – 06083 Ospedalicchio di Bastia Umbra (PG)</p>
+    <div class="footer-social">
+        <a href="https://www.instagram.com/metropolis_urban_dance_studio_/">Instagram</a>  
+    </div>
+        <p class="copyright">2026 Metropolis Urban Dance Studio (creato da me, Alessio Nizzi, come progetto universitario)</p>
+   </footer>
+    
+</body>
+</html>

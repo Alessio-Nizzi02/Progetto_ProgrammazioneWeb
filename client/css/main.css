@@ -13,7 +13,7 @@ header {
     position: sticky;               
     top: 0;
     z-index: 100;
-    background-color: #000000;
+    background-color: #000;
 }
 
 .logo {
@@ -39,20 +39,20 @@ nav ul li a {
     text-decoration: none;
 }
 
-nav ul li:hover, .home, .corsi, .aboutus {
+nav ul li:hover, .home, .corsi, .aboutus, .login {
     border-color: #fff;
 }
 
 body{
     margin: 0;
-    background-color: #000000;
+    background-color: #000;
     color: #fff;
     font-family: "Capsmall", sans-serif;
     letter-spacing: 0.1em;
 }
 
 .button{
-    background-color: #000000;
+    background-color: #000;
     display: inline-block;
     padding: 1em 1em;
     color: #fff;
@@ -62,16 +62,16 @@ body{
 
 .button:hover{
     background-color: #fff;
-    color: #000000;
+    color: #000;
 }
 
 .hero-section {
     display: flex;
-    align-items: inherit;      /* Centra verticalmente il testo rispetto alla foto */
+    align-items: center;      /* Centra verticalmente il testo rispetto alla foto */
     justify-content: space-between;
     gap: 2em;                 /* Crea spazio tra il testo e la foto */
     padding: 2% 10%;
-    height: 25em;
+    min-height: 25em;
 }
 
 .hero-section p {
@@ -239,26 +239,209 @@ margin-top: 1em;
     line-height: 1;
 }
 
+.poker-foto{
+    position: relative;
+    height: 24em;
+}
 
+.poker-foto img{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 10px;
+    transition: all 0.4s ease-out;
+}
+.foto-principale{
+    z-index: 2;
+    box-shadow: 0 10px 25px rgb(0 0 0 0.8);
+}
+.foto-dietro{
+    z-index: 1;
+    transform: translate(20px, 20px) rotate(3deg);
+    filter: brightness(0.6);
+}
 
+.poker-foto:hover .foto-principale{
+    z-index: 1;
+    transform: translate(-15px, -15px) rotate(-3deg);
+    filter: brightness(0.6);
+}
+.poker-foto:hover .foto-dietro{
+    z-index: 2;
+    transform: translate(0, 0) rotate(0deg);
+    filter: brightness(1);
+    box-shadow: 0 10px 25px rgb(0 0 0 0.8);
+}
 
+.fondatori{
+    padding: 3em 10%;
+    background-color: #222;
+    text-align: center;
+}
+.fondatori h2{
+    margin: 0 0 1.5em 0;
+    font-size: 3.5em;
+    line-height: 1;
+}
+.card{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center; /* Centra automaticamente le 2 card sotto */
+    gap: 2.5em;
+    margin-top: 2em;
+}
+.card-maestro{
+    flex: 0 1 calc(33.333% - 2.5em); /* Forza esattamente 3 card per riga */
+    min-width: 260px;                /* Evita che si schiaccino su schermi piccoli */
+    box-sizing: border-box;
+    background-color: #111;
+    border: 2px solid #333;
+    border-radius: 10px;
+    padding: 1.5em;
+    text-align: center;
+    transition: transform 0.3s ease, border-color 0.3s ease, opacity 0.3s ease;
+}
+.card-maestro:hover{
+    transform: translateY(-8px);
+    border-color: #fff;
+}
 
+.card-maestro img{
+    width: 100%;
+    height: 24em;
+    object-fit: cover;
+    object-position: top center;
+    border-radius: 8px;
+    margin-bottom: 1.2em;
+}
 
+.card-maestro h3{
+    margin: 0 0 0.2em 0;
+    font-size: 1.8em;
+}
 
+.ruolo{
+    margin: 0 0 1em 0;
+    font-size: 0.9em;
+    color: #aaa;
+}
+.cit{
+    font-size: 1em;
+    line-height: 1.5;
+    color: #ddd;
+}
+.titolo-maestro{
+    margin: 1em 0 0.5em 0;
+    font-size: 2.5em;
+    letter-spacing: 0.1em;
+}
 
+.provocazione{
+    text-align: center;
+}
+.prov{
+    font-size: 1.4em;
+}
+.provocazione1{
+    font-size: 2.5em;
+}
 
+.nota-avanzato {
+    max-width: 750px;
+    margin: 3em auto 1em auto;
+    text-align: center;
+    font-size: 1.1em;
+    line-height: 1.6;
+    color: #ccc;
+}
 
+.scelta{
+    min-height: 70vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 3em 10%;
+}
+.scelta-box{
+    width: 100%;
+    max-width: 450px;
+    background-color: #111;
+    border: 2px solid #fff;
+    border-radius: 10px;
+    padding: 2.5em 2em;
+    text-align: center;
+}
 
+.sceltaLoginRegistra{
+    display: flex;
+    border-bottom: 2px solid #333;
+    margin-bottom: 2em;
+}
 
+.btn{
+    flex: 1;
+    background: none;
+    border: none;
+    border-bottom: 3px solid transparent;
+    color: #888;
+    font-family: "Capsmall", sans-serif;
+    font-size: 1.2em;
+    letter-spacing: 0.1em;
+    padding: 0.8em 0;
+    transition: 0.3s;
+    cursor: pointer;
+}
+.btn.active, .btn:hover{
+    color: #fff;
+    border-bottom-color: #fff;
+}
 
-
-
+.form{
+    display: flex;
+    flex-direction: column;
+    gap: 1.2em;
+}
+.form h2{
+    margin: 0 0 0.5em 0;
+    font-size: 2.2em;
+}
+.form input{
+    padding: 0.9em 1em;
+    background-color: #000;
+    border: 2px solid #444;
+    border-radius: 5px;
+    color: #fff;
+    font-size: 1em;
+    outline: none;
+    transition: border-color 0.3s;
+}
+.form input:focus{
+    border-color: #fff;
+}
+.submit{
+    width: 100%;
+    margin-top: 0.5em;
+    font-family: "Capsmall", sans-serif;
+    font-size: 1.1em;
+    letter-spacing: 0.1em;
+    cursor: pointer;
+}
+/* In main.css */
+.msg-feedback {
+    margin-top: 1em;
+    font-size: 0.95em;
+    min-height: 1.2em;
+    color: #ff4d4d; 
+}
 
 
 
 
 footer{
-    background-color: #000000;
+    background-color: #000;
     text-align: center;
     padding: 3em 10%;
     border-top: 2px solid #222;
@@ -283,4 +466,224 @@ footer{
     font-size: 0.8em;
     color: #888;
     margin-top: 2em;
+}
+.toast-metropolis {
+    position: fixed;
+    bottom: 2em;
+    right: 2em;
+    background-color: #111;
+    color: #fff;
+    border: 2px solid #fff;
+    border-radius: 8px;
+    padding: 1em 1.5em;
+    font-family: "Capsmall", sans-serif;
+    font-size: 1em;
+    letter-spacing: 0.1em;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.85);
+    z-index: 1000;
+    opacity: 0;
+    transform: translateY(30px);
+    pointer-events: none;
+    transition: opacity 0.35s ease, transform 0.35s ease;
+}
+
+.toast-metropolis.visibile {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* =========================================
+   TABLET (fino a 992px)
+   ========================================= */
+@media (max-width: 992px) {
+    /* Hero Section */
+    .hero-section {
+        flex-direction: column;
+        text-align: center;
+        padding: 3em 7%;
+    }
+
+    .hero-text, .hero-img {
+        width: 100%;
+    }
+
+    .hero-section p {
+        margin: 1em auto;
+    }
+
+    .metro {
+        font-size: 4em;
+    }
+
+    /* Corsi: 2 card sopra e Avanzato centrato sotto */
+    #sec2 {
+        padding: 0 7%;
+        gap: 2em;
+    }
+
+    /* About Us: 2 insegnanti per riga su tablet */
+    .card-maestro {
+        flex: 0 1 calc(50% - 2.5em);
+    }
+
+    .toast-metropolis {
+        left: 5%;
+        right: 5%;
+        bottom: 1.2em;
+        text-align: center;
+    }
+}
+
+/* =========================================
+   SMARTPHONE (fino a 768px)
+   ========================================= */
+@media (max-width: 768px) {
+    /* Header compatto e centrato */
+    header {
+        font-size: 18px;
+        flex-direction: column;
+        gap: 0.8em;
+        padding: 1em;
+    }
+
+    nav ul {
+        gap: 1em;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    /* Hero & Poker Foto (evita sbordi orizzontali) */
+    .hero-section {
+        padding: 2em 5%;
+        overflow-x: hidden;
+    }
+
+    .metro {
+        font-size: 2.8em;
+    }
+
+    .poker-foto {
+        height: 18em;
+        width: 90%;
+        margin: 1em auto 0 auto;
+    }
+
+    .foto-dietro {
+        transform: translate(10px, 10px) rotate(2deg);
+    }
+
+    /* Home: Sezione 1 e Galleria a 1 colonna */
+    #sec1 {
+        padding: 2em 5%;
+    }
+
+    #sec1 h2 {
+        font-size: 2.2em;
+    }
+
+    .galleria {
+        grid-template-columns: 1fr;
+        gap: 1.5em;
+        margin-top: 2em;
+    }
+
+    #container-img, .container-img1, .container-img2, .container-img3 {
+        grid-column: auto;
+    }
+
+    /* Corsi: Card incolonnate */
+    .titolo-pagina {
+        font-size: 1.5em;
+        padding: 0 5%;
+    }
+
+    #sec2 {
+        grid-template-columns: 1fr;
+        padding: 0 5%;
+        gap: 1.5em;
+        margin-top: 2em;
+    }
+
+    #under, #over, #avanzato {
+        grid-column: auto;
+        min-height: 24em;
+        padding: 2em 1em;
+    }
+
+    #sec2 h2 {
+        font-size: 2.5em;
+    }
+
+    #sec2 h3 {
+        font-size: 2em;
+    }
+
+    #sec2 p {
+        font-size: 1.3em;
+    }
+
+    /* Box Prenotazioni */
+    #prenotazioni {
+        margin: 2em 5% 3em 5%;
+        padding: 2em 1.2em;
+    }
+
+    #sceltacorso {
+        width: 100%;
+        margin-right: 0;
+        margin-bottom: 1em;
+    }
+
+    /* About Us: Insegnanti a 1 colonna */
+    .fondatori {
+        padding: 2.5em 5%;
+    }
+
+    .fondatori h2 {
+        font-size: 2.3em;
+    }
+
+    .titolo-maestro {
+        font-size: 2em;
+    }
+
+    .card-maestro {
+        flex: 0 1 100%;
+        min-width: 0;
+    }
+
+    .card-maestro img {
+        height: 20em;
+    }
+
+    .prov {
+        font-size: 1.1em;
+    }
+
+    .provocazione1 {
+        font-size: 1.8em;
+    }
+
+    /* Login & Footer */
+    .scelta {
+        padding: 2em 5%;
+    }
+
+    .scelta-box {
+        padding: 2em 1.2em;
+    }
+
+    .form h2 {
+        font-size: 1.8em;
+    }
+
+    footer {
+        padding: 2.5em 5%;
+    }
+    .toast-metropolis {
+        left: 5%;
+        right: 5%;
+        bottom: 1.2em;
+        text-align: center;
+    }
 }
